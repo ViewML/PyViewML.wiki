@@ -1,4 +1,4 @@
-Certainly! Within the grant's scope, "ViewML" is set to resolve several critical problems and fulfill essential needs within the realm of artificial intelligence research and development:
+Within the grant's scope, "ViewML" is set to resolve several critical problems and fulfill essential needs within the realm of artificial intelligence research and development:
 
 1. Simplifying Complex AI Processes: The intricate nature of creating and training machine learning models often deters individuals lacking extensive technical expertise. "ViewML" steps in to simplify these processes through an intuitive graphical user interface (GUI), facilitating dataset import, model selection, and training without necessitating intricate coding skills.
 
